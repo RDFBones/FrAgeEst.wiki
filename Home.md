@@ -92,6 +92,7 @@ This wiki should satisfy two objectives at once. On the one hand, the wiki conta
 * [Investigation planning](Investigation planning FrAgeEst)
 * [Study design execution](Study design execution FrAgeEst)
 * [Drawing a conclusion](Drawing a conclusion FrAgeEst)
-* [Drawing a conclusion](https://github.com/RDFBones/FrSexEst.wiki.git)
+* [General tips for extension writing](General tips for extension writing FrAgeEst)
+
     
-    For a first impression, it is recommended to read them in the order ahead. Some of these pages relate to other pages which further explicate some points. The last page addresses programmers exclusively and can be skipped. The network graphs in this wiki follow the key to symbols in network graphs defined in the RDFBOnes-O wiki.
+For a first impression, it is recommended to read them in the order ahead. Some of these pages relate to other pages which further explicate some points. The last page addresses programmers exclusively and can be skipped. The network graphs in this wiki follow the key to symbols in network graphs defined in the RDFBOnes-O wiki.
