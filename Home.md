@@ -9,67 +9,68 @@ In this case, the evaluant is a specimen under investigation. The assays of the 
 
 ## Cranium:
 
-Sutura Coronoidea
+**Sutura Coronoidea**
 
- C1 = open = >45 years 
- C1 = fusion = 45-54 years 
- C1 = closed = <54 years 
+C1 = open = >45 years 
+C1 = fusion = 45-54 years 
+C1 = closed = <54 years 
 
- C2 = open = >70 years 
- C2 = fusion = 70 years 
- C2 = closed = <70 years 
+C2 = open = >70 years 
+C2 = fusion = 70 years 
+C2 = closed = <70 years 
 
- C3 = open = >33 years 
- C3 = fusion = 33-42 years 
- C3 = closed = <42 years 
-
-
-Sutura Sagittalis
-
- S1 = open = >50 years 
- S1 = fusion = 50-59 years 
- S1 = closed = <59 years 
-
- S2 = open = >35 years 
- S2 = fusion = 35-44 years 
- S2 = closed = <44 years 
-
- S3 = open = >20 years 
- S3 = fusion = 20-29 years 
- S3 = closed = <29 years 
-
- S4 = open = >38 years 
- S4 = fusion = 38-47 years 
- S4 = closed = <47 years 
+C3 = open = >33 years 
+C3 = fusion = 33-42 years 
+C3 = closed = <42 years 
 
 
-Sutura Lambdoidea
+**Sutura Sagittalis**
 
- L1 = open = >55 years 
- L1 = fusion = 55-64 years 
- L1 = closed = <64 years 
+S1 = open = >50 years 
+S1 = fusion = 50-59 years 
+S1 = closed = <59 years 
 
- L2 = open = >65 years 
- L2 = fusion = 65-74 years 
- L2 = closed = <74 years 
+S2 = open = >35 years 
+S2 = fusion = 35-44 years 
+S2 = closed = <44 years 
 
- L3 = open = >70 years 
- L3 = fusion = 70 years 
- L3 = closed = <70 years 
+S3 = open = >20 years 
+S3 = fusion = 20-29 years 
+S3 = closed = <29 years 
 
-
-Sphenofrontal Suture
-
- SF1 = open = >50 years
- SF1 = fusion = 50-59 years 
- SF1 = closed = <59 years 
+S4 = open = >38 years 
+S4 = fusion = 38-47 years 
+S4 = closed = <47 years 
 
 
-Sphenoparietal Suture
+**Sutura Lambdoidea**
 
- SP1 = open = >55 years
- SP1 = fusion = 55-64 years 
- SP1 = closed = <64 years
+L1 = open = >55 years 
+L1 = fusion = 55-64 years 
+L1 = closed = <64 years 
+
+L2 = open = >65 years 
+L2 = fusion = 65-74 years 
+L2 = closed = <74 years 
+
+L3 = open = >70 years 
+L3 = fusion = 70 years 
+L3 = closed = <70 years 
+
+
+**Sphenofrontal Suture**
+
+SF1 = open = >50 years
+SF1 = fusion = 50-59 years 
+SF1 = closed = <59 years 
+
+
+**Sphenoparietal Suture**
+
+SP1 = open = >55 years
+SP1 = fusion = 55-64 years 
+SP1 = closed = <64 years
+
 
 These traits (regarded as “assays” in the framework of RDF-Bones) and their age range are in general according to  Vallois 1937 and adjusted by Hermann et al. 1990.Ferembach et al. The traits of the degree of ectocranial suture closure are evaluated according to Hermann et al. 1990. 
 
