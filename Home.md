@@ -87,8 +87,7 @@ A.E.W. Miles, The dentition in the assessment of individual age in skeletal mate
 ## Wiki index
 
 This wiki should satisfy two objectives at once. On the one hand, the wiki contains further information about the extension itself (mostly network graphs) and some general tips for writing extensions to make FrAgeEst understandable and a valuable resource for programmers interested in writing their own extensions. On the other hand, it explicates the workflow of an FrAgeEst investigation for anthropologists interested in carrying out age estimations accordingly and archiving research data. The information is spread over the following wiki pages:
-
-    General structure of FrAgeEst
+[General structure of FrAgeEst](General structure of FrAgeEst)
     Investigation planning
     Study design execution
     Drawing a conclusion
