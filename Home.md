@@ -11,7 +11,7 @@ In this case, the evaluant is a specimen under investigation. The assays of the 
 
 **Sutura Coronoidea**
 
-C1 = open = >45 years; C1 = fusion = 45-54 years; C1 = closed = <54 years 
+C1 = open = >45 years / C1 = fusion = 45-54 years / C1 = closed = <54 years 
 
 C2 = open = >70 years 
 C2 = fusion = 70 years 
