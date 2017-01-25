@@ -15,9 +15,11 @@ In this case, the evaluant is a specimen under investigation. The assays of the 
 * C1 = fusion = 45-54 years 
 * C1 = closed = <54 years 
 
+
 * C2 = open = >70 years 
 * C2 = fusion = 70 years 
 * C2 = closed = <70 years 
+
 
 * C3 = open = >33 years 
 * C3 = fusion = 33-42 years 
@@ -26,17 +28,20 @@ In this case, the evaluant is a specimen under investigation. The assays of the 
 
 **Sutura Sagittalis**
 
-S* 1 = open = >50 years 
+* S1 = open = >50 years 
 * S1 = fusion = 50-59 years 
 * S1 = closed = <59 years 
+
 
 * S2 = open = >35 years 
 * S2 = fusion = 35-44 years 
 * S2 = closed = <44 years 
 
+
 * S3 = open = >20 years 
 * S3 = fusion = 20-29 years 
 * S3 = closed = <29 years 
+
 
 * S4 = open = >38 years 
 * S4 = fusion = 38-47 years 
@@ -49,9 +54,11 @@ S* 1 = open = >50 years
 * L1 = fusion = 55-64 years 
 * L1 = closed = <64 years 
 
+
 * L2 = open = >65 years 
 * L2 = fusion = 65-74 years 
 * L2 = closed = <74 years 
+
 
 * L3 = open = >70 years 
 * L3 = fusion = 70 years 
