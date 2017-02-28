@@ -1,5 +1,6 @@
 The planning phase (not to be confused with the subclass Planning.FrAgeEst) is a sub-process of Investigation.FrAgeEst and investigations in general and comprises all preparations that are necessarily undertaken before the work on the material can begin.
 
+[[/Graphs_FrAgeEst/Planning.JPG]]
 
 Usually, the planning of an investigation begins with the formulation of a testable hypothesis. This is not the case for FrAgeEst since this type of investigation is carried out just to obtain the estimated age of human skulls and not to test a specific hypothesis. Of course, there are testable hypotheses related to sex estimation in general. For example, if the age of an individual can objectively, reliably or validly be estimated by the methods used. But testing these hypotheses is different from a regular age estimation which is a mere practical task.
 
