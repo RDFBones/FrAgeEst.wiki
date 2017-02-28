@@ -2,6 +2,8 @@
 
 In the context of RDFBones, the age estimation of human skulls is regarded as an investigation, i.e. a research process carried out to obtain a clearly defined output. Therefore, Investigation.FrAgeEst is a subclass of ‘Investigation’. For each investigation carried out, a new instance of Investigation.FrAgeEst is generated.
 
+[[/Graphs_FrAgeEst/Investigation.JPG]]
+
 ## Parts of an investigation
 In general, each FrSexEst investigation has four sub-processes:
 * [Planning.FrAgeEst](Planning.FrAgeEst)
