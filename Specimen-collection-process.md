@@ -9,6 +9,6 @@ The first step is carried out by the software RDFBones and not the ontologies RD
 [[/Graphs_FrAgeEst/SpecimenCollection.JPG]]
 
 
-[[/Graphs_FrAgeEst/MaterialSpecification.JPG]]
+[[/Graphs_FrAgeEst/MaterialSpecificationt.JPG]]
 
 
